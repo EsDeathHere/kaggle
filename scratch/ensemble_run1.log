@@ -1,0 +1,44 @@
+16:43:51 | INFO    | src.data_loader | train shape: (699689, 29)
+16:43:51 | INFO    | src.data_loader | train: no missing values
+16:43:51 | INFO    | src.data_loader | train target balance: {0: 0.8221, 1: 0.1779}
+16:43:51 | INFO    | src.data_loader | test shape: (299867, 28)
+16:43:51 | INFO    | src.data_loader | test: no missing values
+16:43:51 | WARNING | src.models | Skipping 'xgb': xgboost is not installed
+16:43:51 | WARNING | src.models | Skipping 'cat': catboost is not installed
+16:43:51 | INFO    | __main__ | Models: ['lgb_d2', 'lgb_nl7', 'lgb_base', 'hgb']
+16:43:54 | INFO    | src.features | FeatureBuilder: 20 numeric, 7 categorical, 51 engineered -> 78 features
+16:44:58 | INFO    | __main__ | Fold 1/5  lgb_d2    AUC = 0.83604  (iters=3092, 61s)
+16:45:33 | INFO    | __main__ | Fold 1/5  lgb_nl7   AUC = 0.83588  (iters=1805, 35s)
+16:45:51 | INFO    | __main__ | Fold 1/5  lgb_base  AUC = 0.83554  (iters=835, 18s)
+16:46:28 | INFO    | __main__ | Fold 1/5  hgb       AUC = 0.83557  (iters=1914, 37s)
+16:47:19 | INFO    | __main__ | Fold 2/5  lgb_d2    AUC = 0.83643  (iters=3034, 50s)
+16:47:47 | INFO    | __main__ | Fold 2/5  lgb_nl7   AUC = 0.83622  (iters=1533, 28s)
+16:48:05 | INFO    | __main__ | Fold 2/5  lgb_base  AUC = 0.83594  (iters=759, 18s)
+16:48:39 | INFO    | __main__ | Fold 2/5  hgb       AUC = 0.83597  (iters=1508, 34s)
+16:49:15 | INFO    | __main__ | Fold 3/5  lgb_d2    AUC = 0.83494  (iters=2349, 36s)
+16:49:42 | INFO    | __main__ | Fold 3/5  lgb_nl7   AUC = 0.83508  (iters=1399, 27s)
+16:49:55 | INFO    | __main__ | Fold 3/5  lgb_base  AUC = 0.83459  (iters=689, 14s)
+16:50:20 | INFO    | __main__ | Fold 3/5  hgb       AUC = 0.83459  (iters=1155, 25s)
+16:51:05 | INFO    | __main__ | Fold 4/5  lgb_d2    AUC = 0.83679  (iters=2684, 45s)
+16:51:32 | INFO    | __main__ | Fold 4/5  lgb_nl7   AUC = 0.83654  (iters=1379, 27s)
+16:51:46 | INFO    | __main__ | Fold 4/5  lgb_base  AUC = 0.83619  (iters=676, 14s)
+16:52:18 | INFO    | __main__ | Fold 4/5  hgb       AUC = 0.83621  (iters=1600, 32s)
+16:53:04 | INFO    | __main__ | Fold 5/5  lgb_d2    AUC = 0.83569  (iters=2746, 45s)
+16:53:30 | INFO    | __main__ | Fold 5/5  lgb_nl7   AUC = 0.83552  (iters=1354, 26s)
+16:53:45 | INFO    | __main__ | Fold 5/5  lgb_base  AUC = 0.83542  (iters=804, 15s)
+16:54:15 | INFO    | __main__ | Fold 5/5  hgb       AUC = 0.83521  (iters=1423, 30s)
+16:54:16 | INFO    | __main__ | lgb_d2    OOF AUC = 0.835971  fold std = 0.000638
+16:54:16 | INFO    | __main__ | lgb_nl7   OOF AUC = 0.835843  fold std = 0.000513
+16:54:16 | INFO    | __main__ | lgb_base  OOF AUC = 0.835534  fold std = 0.000547
+16:54:16 | INFO    | __main__ | hgb       OOF AUC = 0.835503  fold std = 0.000574
+16:57:23 | INFO    | __main__ | blend prob  equal     OOF AUC = 0.836040
+16:57:23 | INFO    | __main__ | blend prob  optimized OOF AUC = 0.836115
+16:57:23 | INFO    | __main__ | blend logit equal     OOF AUC = 0.836040
+16:57:23 | INFO    | __main__ | blend logit optimized OOF AUC = 0.836115
+16:57:23 | INFO    | __main__ | blend rank  equal     OOF AUC = 0.836039
+16:57:23 | INFO    | __main__ | blend rank  optimized OOF AUC = 0.836114
+16:57:23 | INFO    | __main__ | Chosen blend: prob {'lgb_d2': 0.5283974543592698, 'lgb_nl7': 0.2198375174002784, 'lgb_base': 0.2517650282404519} -> OOF AUC = 0.836115
+16:57:23 | INFO    | __main__ | Saved per-model OOF/test predictions to /home/farid/competitions/kaggle-s6e12/artifacts/preds
+16:57:23 | INFO    | __main__ | OOF AUC 0.836115 beats baseline 0.835534: replacing bundle and submission.csv
+16:57:25 | INFO    | __main__ | Saved ensemble bundle, features and metadata to /home/farid/competitions/kaggle-s6e12/artifacts
+16:57:25 | INFO    | src.train | Wrote 299867 rows to /home/farid/competitions/kaggle-s6e12/submissions/submission.csv
